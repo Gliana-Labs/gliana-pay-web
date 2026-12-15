@@ -101,7 +101,7 @@
 
           // Assign alert settings
           if (settings) {
-            minAmount = settings.min_amount || 0.01;
+            minAmount = (settings.min_amount_sol || 10000000) / 1e9;
           }
 
           // Assign social settings

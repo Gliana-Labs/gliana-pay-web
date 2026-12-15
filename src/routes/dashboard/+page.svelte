@@ -478,7 +478,7 @@
       if (response.ok) {
         const data = await response.json();
         if (data.settings) {
-          const loadedAmount = data.settings.min_amount || 10000000;
+          const loadedAmount = data.settings.min_amount_sol || 10000000;
           minAmount = Math.max(loadedAmount, 10000000) / 1e9;
           soundUrl =
             data.settings.sound_url ||
